@@ -1,0 +1,1 @@
+Here will be placed content that is not directly linked with the IDE itself.
