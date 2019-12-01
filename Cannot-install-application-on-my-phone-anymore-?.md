@@ -1,0 +1,1 @@
+One month ago, Apple changed their API. Since this change, I work hard to find a way to fix it. In the meantime, the application cannot be tested, and I'm sorry for that. I cannot work really every day because I have school too.
